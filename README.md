@@ -1,85 +1,71 @@
 <div align="center">
-  <h1>Hi there, I'm Kowshik Ashish 👋</h1>
-  <p>
-    <strong>Electronics & Communication Engineering Student • Embedded & AIIoT Builder • 4x Hackathon Finalist</strong>
-  </p>
-  <p>
-    Building at the intersection of <strong>microcontroller firmware, digital signal processing, VLSI/RTL design, and full-stack ML applications</strong>.
-  </p>
+  <img src="./header.svg" alt="Kowshik Ashish — Embedded Systems, Applied AI & ECE" width="100%" />
+
+  <br /><br />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3200&pause=1200&color=7D8590&center=true&vCenter=true&width=720&lines=ESP32-S3+Firmware+%26+Monochrome+OLED+Interfaces;Autonomous+AIIoT+Robotics+%26+Geo-Fenced+Telemetry;Full-Stack+Machine+Learning+%26+Agentic+Workflows;Digital+Signal+Processing+%26+RTL%2FVLSI+Design" alt="Typing SVG" />
+  </a>
 
   <p>
-    <a href="https://linkedin.com/in/kowshikashish">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/kowshikashish?tab=repositories">
-      <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=kowshikashish&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+    <a href="https://www.linkedin.com/in/kowshikashish">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/kowshikashishcit/">LeetCode</a> &nbsp;·&nbsp;
+    <a href="mailto:kowshikashishk@gmail.com">kowshikashishk@gmail.com</a>
   </p>
 </div>
 
----
+<br />
 
-### 🔭 What I'm Currently Building & Exploring
+### About
 
-- 🤖 **ESP32-S3 Desk Companion Bot:** Designing a portable, battery-powered hardware companion featuring a monochrome OLED HUD, physical controls, voice interaction, focus timer, and Android/iOS notification & Spotify sync.
-- 🚜 **AgrovisionX:** Developing an autonomous AIIoT agricultural ground rover with geo-fenced navigation, off-road suspension, and automated crop imaging (incubated via WGTech Insight Venture Accelerator & SIH).
-- 🌱 **EcoNudge:** Scaling a global ML-powered carbon footprint tracking and behavioral reduction platform with country-specific energy/diet metrics and an interactive biosphere visualizer.
-- ⚡ **Silicon & Signal Processing:** Exploring RTL design, FPGA prototyping, and DSP implementations in MATLAB.
+Electronics & Communication Engineering undergraduate at **Chennai Institute of Technology**, focused on bridging physical hardware and intelligent software. My work spans deterministic microcontroller firmware, sensor-driven embedded prototypes, signal processing, and end-to-end machine learning web platforms.
 
----
+<br />
 
-### 🛠️ Engineering Stack
+### Selected Builds
 
 <table>
   <tr>
-    <td valign="top" width="33%">
-      <h4>🔌 Embedded & Hardware</h4>
-      <p>
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-        <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-        <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-        <img src="https://img.shields.io/badge/Verilog_%2F_RTL-2E8B57?style=flat-square" />
-        <img src="https://img.shields.io/badge/Fusion_360-FF6F00?style=flat-square&logo=autodesk&logoColor=white" />
-      </p>
+    <td width="33%" valign="top">
+      <p><strong>01 / ESP32-S3 Desk Companion</strong></p>
+      <p><sub>EMBEDDED · FIRMWARE · CAD</sub></p>
+      <p>Portable, battery-powered hardware companion featuring a custom monochrome OLED HUD, tactile controls, focus timer, voice interaction, and Android/iOS notification & Spotify sync.</p>
+      <p><code>C++</code> <code>ESP32-S3</code> <code>OLED</code> <code>Fusion 360</code></p>
     </td>
-    <td valign="top" width="33%">
-      <h4>📡 DSP & Machine Learning</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" />
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-        <img src="https://img.shields.io/badge/Agentic_AI-6E40C9?style=flat-square" />
-      </p>
+    <td width="33%" valign="top">
+      <p><strong>02 / AgrovisionX</strong></p>
+      <p><sub>AIIOT · AUTONOMOUS ROVER</sub></p>
+      <p>All-terrain autonomous agricultural rover engineered for uneven fields with geo-fenced navigation and automated crop imaging. Incubated at WGTech Insight Venture Accelerator & SIH.</p>
+      <p><code>Embedded</code> <code>Computer Vision</code> <code>IoT</code></p>
     </td>
-    <td valign="top" width="33%">
-      <h4>🌐 Full-Stack & Dev Tools</h4>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-      </p>
+    <td width="33%" valign="top">
+      <p><strong>03 / EcoNudge</strong></p>
+      <p><sub>FULL-STACK · APPLIED ML</sub></p>
+      <p>Global carbon footprint modeling and behavioral reduction web app featuring country-specific energy/diet metrics, flight distance calculation, and an interactive biosphere visualizer.</p>
+      <p><code>Python</code> <code>React</code> <code>Scikit-Learn</code></p>
     </td>
   </tr>
 </table>
 
----
+<br />
 
-### 🏆 Hackathon & Incubation Highlights
+### Engineering Stack
 
-- **4x Hackathon Finalist** across national and campus-level hardware, semiconductor, and AI tracks.
-- **Smart India Hackathon (SIH) & WGTech Insight Venture Accelerator:** Pitched and built proof-of-concept iterations for **AgrovisionX**.
-- **KLA Semicon Hackathon / Bharatiya Antariksh Hackathon / K! Hacks 4.0:** Built solutions spanning semiconductor/hardware challenges, space-tech concepts, and Agentic AI for disaster management.
+| Domain | Technologies & Focus |
+| :--- | :--- |
+| **Embedded & Hardware** | `C` · `C++` · `ESP32 / ESP32-S3` · `Arduino` · `Verilog / RTL` · `Fusion 360` |
+| **AI, ML & Signal Processing** | `Python` · `MATLAB` · `Scikit-Learn` · `Pandas` · `Agentic AI Pipelines` |
+| **Web & Development** | `React` · `JavaScript` · `Node.js` · `Git` · `Linux` |
 
----
+<br />
 
-### 📊 GitHub Activity
+### Recognition & Milestones
+
+- **4x Hackathon Finalist** — Competed across national and campus engineering tracks including **Smart India Hackathon (SIH)**, **KLA Semicon Hackathon**, **Bharatiya Antariksh Hackathon**, and **K! Hacks 4.0**.
+- **Startup Incubation** — Selected for the **WGTech Insight Venture Accelerator (CITIL)** to develop the hardware-software proof of concept for **AgrovisionX**.
+
+<br />
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kowshikashish&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Kowshik's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kowshikashish&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+  <sub>Chennai, India · Open to embedded systems, hardware-software, and applied AI collaborations</sub>
 </div>
