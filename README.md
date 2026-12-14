@@ -1,11 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Kowshik Ashish — Embedded Systems & Applied AI" width="100%" />
-
-  <br /><br />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+ESP32-S3+Hardware+Companions+%26+OLED+Interfaces;Engineering+Autonomous+AIIoT+Rovers+(AgrovisionX);Scaling+Global+ML+Carbon+Analytics+(EcoNudge);Exploring+Digital+Signal+Processing+%26+RTL%2FVLSI+Design" alt="Typing SVG" />
-  </a>
+  <img src="./banner.svg" alt="Kowshik Ashish — Embedded Systems, Applied AI & ECE" width="100%" />
 
   <br />
 
@@ -91,18 +85,10 @@ Electronics & Communication Engineering undergraduate at **Chennai Institute of 
 
 ### 🏆 Hackathons & Incubation
 
-| Milestone | Scope & Impact |
+| Milestone | Scope &amp; Impact |
 | :--- | :--- |
 | **4x Hackathon Finalist** | Reached finals across national and campus engineering tracks including **Smart India Hackathon (SIH)**, **KLA Semicon Hackathon**, **Bharatiya Antariksh Hackathon**, and **K! Hacks 4.0**. |
 | **WGTech Insight Venture Accelerator** | Selected at **CITIL** to develop the hardware-software proof of concept for **AgrovisionX**. |
-
----
-
-### 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kowshikashish&bg_color=090D16&color=38BDF8&line=38BDF8&point=34D399&area=true&area_color=38BDF8&hide_border=true&custom_title=Commit%20Telemetry" width="100%" alt="Kowshik Ashish GitHub Activity Graph" />
-</div>
 
 <br />
 
