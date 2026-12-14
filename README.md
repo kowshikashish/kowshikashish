@@ -1,85 +1,71 @@
 <div align="center">
+  <img src="./banner.png" alt="Kowshik Ashish Banner" width="100%" />
 
-# Kowshik Ashish
+  <h3>Electronics &amp; Communication Engineering Student · Embedded &amp; Applied AI Builder</h3>
 
-**Electronics & Communication Engineering Student · Embedded Systems & Applied AI · 4x Hackathon Finalist**
-
-`ESP32-S3 Firmware` · `Autonomous AIIoT` · `Digital Signal Processing` · `Full-Stack ML`
+  <p>
+    <a href="https://www.linkedin.com/in/kowshikashish">
+      <img src="https://img.shields.io/badge/LINKEDIN-BFDBFE?style=for-the-badge&logo=linkedin&logoColor=1E293B" alt="LinkedIn" />
+    </a>
+    <a href="https://leetcode.com/u/kowshikashishcit/">
+      <img src="https://img.shields.io/badge/LEETCODE-FDE68A?style=for-the-badge&logo=leetcode&logoColor=1E293B" alt="LeetCode" />
+    </a>
+    <a href="mailto:kowshikashishk@gmail.com">
+      <img src="https://img.shields.io/badge/GMAIL-BBF7D0?style=for-the-badge&logo=gmail&logoColor=1E293B" alt="Gmail" />
+    </a>
+  </p>
+</div>
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/kowshikashish)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=FBBF24)](https://leetcode.com/u/kowshikashishcit/)
-[![Email](https://img.shields.io/badge/kowshikashishk@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:kowshikashishk@gmail.com)
+### Hey, I'm Kowshik! 👋
 
-</div>
+I'm an **Electronics & Communication Engineering student** at **Chennai Institute of Technology** and a **4x Hackathon Finalist** passionate about **Embedded Systems, Signal Processing, and Applied AI**. I love turning raw circuits, microcontrollers, and machine learning models into tangible hardware-software products that solve real-world problems.
 
 ---
 
-### About
+### What am I into? 🛰️
 
-I'm an ECE undergraduate at **Chennai Institute of Technology** building systems where physical hardware meets intelligent software—ranging from microcontroller firmware, monochrome OLED interfaces, and 3D-modeled enclosures to signal processing and full-stack machine learning web apps.
+<img align="right" width="215" src="./mascot.png" alt="Hardware & AI Builder Mascot" />
 
----
+Beyond everyday coding, I'm deeply curious about **Embedded Firmware, Digital Signal Processing (DSP), RTL/VLSI Design, and Agentic AI**. I love understanding how systems behave from the silicon and sensor layer all the way up to cloud APIs—building **responsive, deterministic, and intelligent devices**.
 
-### Featured Builds
+Right now I'm building custom **ESP32-S3 hardware companions**, engineering autonomous **AIIoT field rovers**, and scaling **full-stack ML platforms**—working toward creating **impactful hardware-software systems and becoming a well-rounded systems & AI engineer**.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <p><sub><strong>01 · EMBEDDED HARDWARE</strong></sub></p>
-      <h4>ESP32-S3 Desk Companion</h4>
-      <p>Portable, rechargeable hardware companion with a monochrome OLED screen, physical controls, focus timer, voice interaction, and phone notification &amp; music sync.</p>
-      <p><code>C++</code> <code>ESP32-S3</code> <code>OLED</code> <code>Fusion 360</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <p><sub><strong>02 · AUTONOMOUS AIIOT</strong></sub></p>
-      <h4>AgrovisionX Rover</h4>
-      <p>Autonomous agricultural ground rover designed for uneven terrain with geo-fenced navigation and automated crop image capture, developed through WGTech Insight Venture Accelerator &amp; SIH.</p>
-      <p><code>Embedded</code> <code>Computer Vision</code> <code>IoT</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <p><sub><strong>03 · APPLIED ML WEB</strong></sub></p>
-      <h4>EcoNudge</h4>
-      <p>Global carbon footprint calculator and behavioral reduction web app featuring country-specific energy and diet metrics, flight distance calculation, and an interactive biosphere view.</p>
-      <p><code>Python</code> <code>React</code> <code>Scikit-Learn</code></p>
-    </td>
-  </tr>
-</table>
+<br clear="right" />
 
 ---
 
-### Tech Stack
+### 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <strong>Embedded &amp; Hardware</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=c,cpp,arduino,linux&theme=dark" alt="Embedded and Linux icons" /><br /><br />
-      <sub><code>ESP32 / ESP32-S3</code> · <code>RTL / Verilog</code> · <code>Fusion 360</code></sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>AI, ML &amp; Signal Processing</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,matlab&theme=dark" alt="Python, ML, and MATLAB icons" /><br /><br />
-      <sub><code>Pandas</code> · <code>Agentic AI</code> · <code>DSP</code></sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>Web &amp; Engineering Tools</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=react,js,nodejs,git&theme=dark" alt="React, JavaScript, Node.js, and Git icons" /><br /><br />
-      <sub><code>REST APIs</code> · <code>VS Code</code> · <code>GitHub</code></sub>
-    </td>
-  </tr>
-</table>
+> *Languages, hardware platforms, signal-processing tools, and full-stack frameworks in my toolkit.*
 
----
+**Languages & HDL**
 
-### Highlights
+![C](https://img.shields.io/badge/C-BFDBFE?style=for-the-badge&logo=c&logoColor=1E293B)
+![C++](https://img.shields.io/badge/C++-DDD6FE?style=for-the-badge&logo=cplusplus&logoColor=1E293B)
+![Python](https://img.shields.io/badge/PYTHON-FDE68A?style=for-the-badge&logo=python&logoColor=1E293B)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-FED7AA?style=for-the-badge&logo=javascript&logoColor=1E293B)
+![MATLAB](https://img.shields.io/badge/MATLAB-BAE6FD?style=for-the-badge&logo=mathworks&logoColor=1E293B)
+![Verilog](https://img.shields.io/badge/VERILOG_%2F_RTL-BBF7D0?style=for-the-badge&logoColor=1E293B)
 
-* **4x Hackathon Finalist** across national and campus engineering tracks including **Smart India Hackathon (SIH)**, **KLA Semicon Hackathon**, **Bharatiya Antariksh Hackathon**, and **K! Hacks 4.0**.
-* **WGTech Insight Venture Accelerator (CITIL)** participant advancing the hardware-software proof of concept for **AgrovisionX**.
+**Embedded, Hardware & CAD**
 
----
+![ESP32-S3](https://img.shields.io/badge/ESP32--S3-FECDD3?style=for-the-badge&logo=espressif&logoColor=1E293B)
+![Arduino](https://img.shields.io/badge/ARDUINO-A5F3FC?style=for-the-badge&logo=arduino&logoColor=1E293B)
+![Fusion 360](https://img.shields.io/badge/FUSION_360-FDE68A?style=for-the-badge&logo=autodesk&logoColor=1E293B)
+![Linux](https://img.shields.io/badge/LINUX-E2E8F0?style=for-the-badge&logo=linux&logoColor=1E293B)
 
-<div align="center">
-  <sub>Chennai, India · Always building, testing, and iterating</sub>
-</div>
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/REACT-BAE6FD?style=for-the-badge&logo=react&logoColor=1E293B)
+![HTML5](https://img.shields.io/badge/HTML5-FED7AA?style=for-the-badge&logo=html5&logoColor=1E293B)
+![CSS3](https://img.shields.io/badge/CSS3-BFDBFE?style=for-the-badge&logo=css3&logoColor=1E293B)
+![Node.js](https://img.shields.io/badge/NODE.JS-BBF7D0?style=for-the-badge&logo=nodedotjs&logoColor=1E293B)
+![Git](https://img.shields.io/badge/GIT-FECACA?style=for-the-badge&logo=git&logoColor=1E293B)
+
+**AI / ML & Data**
+
+![Scikit-Learn](https://img.shields.io/badge/SCIKIT--LEARN-FED7AA?style=for-the-badge&logo=scikitlearn&logoColor=1E293B)
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FDE68A?style=for-the-badge&logo=tensorflow&logoColor=1E293B)
+![Pandas](
