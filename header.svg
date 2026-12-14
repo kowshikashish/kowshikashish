@@ -1,109 +1,80 @@
-<svg width="960" height="230" viewBox="0 0 960 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="220" viewBox="0 0 960 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="230" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090D16" />
-      <stop offset="55%" stop-color="#0D1322" />
+      <stop offset="60%" stop-color="#0D1322" />
       <stop offset="100%" stop-color="#11192E" />
     </linearGradient>
 
-    
-    <linearGradient id="traceGrad" x1="480" y1="30" x2="930" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1" />
+    <linearGradient id="traceGrad" x1="520" y1="40" x2="910" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
       <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35" />
     </linearGradient>
 
-    <linearGradient id="waveGrad" x1="500" y1="115" x2="920" y2="115" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.0" />
-      <stop offset="50%" stop-color="#34D399" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
+    <linearGradient id="waveGrad" x1="520" y1="110" x2="920" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.1" />
     </linearGradient>
 
-    
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#1E293B" />
     </pattern>
 
-    
-    <radialGradient id="orbGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 115) scale(210 110)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+    <radialGradient id="orbGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 110) scale(210 105)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
   </defs>
 
   
-  <rect width="960" height="230" rx="16" fill="url(#bgGrad)" />
-  <rect width="960" height="230" rx="16" fill="url(#dotGrid)" opacity="0.7" />
-  <rect x="0.75" y="0.75" width="958.5" height="228.5" rx="15.25" stroke="#1E293B" stroke-width="1.5" />
+  <rect width="960" height="220" rx="16" fill="url(#bgGrad)" />
+  <rect width="960" height="220" rx="16" fill="url(#dotGrid)" opacity="0.7" />
+  <rect x="0.75" y="0.75" width="958.5" height="218.5" rx="15.25" stroke="#1E293B" stroke-width="1.5" />
 
   
-  <ellipse cx="740" cy="115" rx="220" ry="110" fill="url(#orbGlow)" />
+  <ellipse cx="730" cy="110" rx="215" ry="105" fill="url(#orbGlow)" />
 
   
-  <g opacity="0.95">
-    
-    <path d="M540 55 H630 L655 80 H890" stroke="url(#traceGrad)" stroke-width="1.4" fill="none" />
-    <path d="M565 175 H645 L670 150 H905" stroke="url(#traceGrad)" stroke-width="1.4" fill="none" />
-    <path d="M600 35 H690 L710 55 H860" stroke="#1E293B" stroke-width="1.2" fill="none" />
-    <path d="M610 195 H705 L725 175 H875" stroke="#1E293B" stroke-width="1.2" fill="none" />
+  <g>
+    <path d="M540 52 H630 L655 77 H890" stroke="url(#traceGrad)" stroke-width="1.5" fill="none" />
+    <path d="M565 168 H645 L670 143 H905" stroke="url(#traceGrad)" stroke-width="1.5" fill="none" />
+    <path d="M600 34 H690 L710 54 H860" stroke="#1E293B" stroke-width="1.2" fill="none" />
+    <path d="M610 186 H705 L725 166 H875" stroke="#1E293B" stroke-width="1.2" fill="none" />
 
     
-    <circle cx="540" cy="55" r="3" fill="#0D1322" stroke="#38BDF8" stroke-width="1.5" />
-    <circle cx="890" cy="80" r="3" fill="#38BDF8" />
-    <circle cx="565" cy="175" r="3" fill="#0D1322" stroke="#818CF8" stroke-width="1.5" />
-    <circle cx="905" cy="150" r="3" fill="#818CF8" />
+    <circle cx="540" cy="52" r="3.5" fill="#0D1322" stroke="#38BDF8" stroke-width="1.6" />
+    <circle cx="750" cy="77" r="3" fill="#38BDF8" />
+    <circle cx="890" cy="77" r="3.5" fill="#38BDF8" />
+    <circle cx="565" cy="168" r="3.5" fill="#0D1322" stroke="#818CF8" stroke-width="1.6" />
+    <circle cx="775" cy="143" r="3" fill="#34D399" />
+    <circle cx="905" cy="143" r="3.5" fill="#818CF8" />
 
     
-    <path d="M520 115 Q 555 75, 590 115 T 660 115 T 730 115 T 800 115 T 870 115 T 930 115" stroke="url(#waveGrad)" stroke-width="2.2" fill="none">
-      <animate attributeName="d" dur="4s" repeatCount="indefinite" values="
-          M520 115 Q 555 75, 590 115 T 660 115 T 730 115 T 800 115 T 870 115 T 930 115;
-          M520 115 Q 555 155, 590 115 T 660 115 T 730 115 T 800 115 T 870 115 T 930 115;
-          M520 115 Q 555 75, 590 115 T 660 115 T 730 115 T 800 115 T 870 115 T 930 115
-        " />
-    </path>
+    <path d="M525 110 Q 560 72, 595 110 T 665 110 T 735 110 T 805 110 T 875 110 T 925 110" stroke="url(#waveGrad)" stroke-width="2.4" fill="none" />
 
     
-    <path d="M530 115 Q 575 148, 620 115 T 710 115 T 800 115 T 890 115" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.4" stroke-dasharray="4 4" fill="none">
-      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="2.5s" repeatCount="indefinite" />
-    </path>
-
-    
-    <circle r="3.5" fill="#38BDF8">
-      <animateMotion dur="3.6s" repeatCount="indefinite" path="M540 55 H630 L655 80 H890" />
-      <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite" />
-    </circle>
-
-    
-    <circle r="3.5" fill="#34D399">
-      <animateMotion dur="4.2s" repeatCount="indefinite" path="M565 175 H645 L670 150 H905" />
-      <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" repeatCount="indefinite" />
-    </circle>
+    <path d="M535 110 Q 580 142, 625 110 T 715 110 T 805 110 T 895 110" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.4" stroke-dasharray="4 4" fill="none" />
   </g>
 
   
-  
-  <rect x="44" y="34" width="218" height="24" rx="12" fill="#131C31" stroke="#1E293B" />
-  <circle cx="58" cy="46" r="4" fill="#34D399">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
-  </circle>
-  <text x="70" y="50" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">
+  <rect x="44" y="30" width="218" height="24" rx="12" fill="#131C31" stroke="#1E293B" />
+  <circle cx="58" cy="42" r="4" fill="#34D399" />
+  <text x="70" y="46" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">
     4X HACKATHON FINALIST
   </text>
 
-  
-  <text x="44" y="108" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.1">
+  <text x="44" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.1">
     Kowshik Ashish
   </text>
 
-  
-  <text x="44" y="140" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.3">
-    Embedded Systems · Applied AI · Electronics &amp; Comm. Eng.
+  <text x="44" y="134" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.3">
+    Embedded Systems · Applied AI · ECE
   </text>
 
-  
-  <line x1="44" y1="164" x2="480" y2="164" stroke="#1E293B" stroke-width="1" />
-  <text x="44" y="188" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">
-    Designing deterministic firmware, autonomous AIIoT hardware, and ML platforms.
+  <line x1="44" y1="156" x2="480" y2="156" stroke="#1E293B" stroke-width="1" />
+  <text x="44" y="180" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">
+    ESP32-S3 firmware, autonomous AIIoT rovers, DSP &amp; full-stack ML.
   </text>
 </svg>
